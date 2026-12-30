@@ -10,7 +10,7 @@
 <a href="https://github.com/ashurana01/AURA-Music/releases">What's new</a>
 </p>
 
-![AURA Music, a free music player for Windows, showing the most played songs](screenshots/home.png)
+![AURA Music, a free music player for Windows, showing Home with quick picks and most played songs](screenshots/home.png)
 
 AURA Music is a free music streaming app and music player for Windows. Search any song and press play. Your own music files sit right beside it, with a full equalizer for both. It is built in Rust, so it opens fast and stays smooth.
 
@@ -30,7 +30,7 @@ AURA Music is a free music streaming app and music player for Windows. Search an
 
 | Punjabi hits | Discover new songs |
 |---|---|
-| ![Punjabi songs playlist in AURA Music](screenshots/hits.png) | ![Daily music mixes in AURA Music](screenshots/discover.png) |
+| ![Punjabi songs playlist in AURA Music](screenshots/hits.png) | ![Browse music by genre in AURA Music](screenshots/discover.png) |
 | **Equalizer** | **Full screen player** |
 | ![Music equalizer for Windows with presets](screenshots/equalizer.png) | ![Full screen music player on Windows](screenshots/full-screen.png) |
 
