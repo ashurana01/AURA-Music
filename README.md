@@ -1,31 +1,40 @@
-<img src="screenshots/icon.png" width="72" alt="">
+<p align="center"><a href="https://auramusic.kazescripts.store/"><img src="screenshots/icon.png" width="96" alt="AURA Music logo"></a></p>
 
-# AURA Music
+<h1 align="center">AURA Music: Play and Stream Songs Free on Windows</h1>
 
-A fast music player for Windows. Stream songs and play the music files on your PC in one app. No account needed.
+<p align="center">Search any song, press play and listen free on your PC. No account, no sign-up, no subscription.</p>
 
-**[Download for Windows](https://github.com/ashurana01/AURA-Music/releases/latest)**
+<p align="center">
+<a href="https://github.com/ashurana01/AURA-Music/releases/latest"><b>Download free for Windows 10 and 11</b></a> &nbsp;·&nbsp;
+<a href="https://auramusic.kazescripts.store/">Website</a> &nbsp;·&nbsp;
+<a href="https://github.com/ashurana01/AURA-Music/releases">What's new</a>
+</p>
 
-![Home, with the most played songs for your country](screenshots/home.png)
+![AURA Music, a free music player for Windows, showing the most played songs](screenshots/home.png)
 
-## What it does
+AURA Music is a free music streaming app and music player for Windows. Search any song and press play. Your own music files sit right beside it, with a full equalizer for both. It is built in Rust, so it opens fast and stays smooth.
 
-- **Hits for your country:** Bollywood, Punjabi, English and more, picked by your Windows region
-- **Search that finds songs:** no news, clips or live streams
-- **Discover:** a new mix every day, based on what you play and like
-- **Your own files:** add your music folders and play them next to streamed songs
-- **Playlists:** make your own, or paste a public playlist link to import it
-- **Equalizer:** 10 bands, 31 bands or parametric, with presets
-- **Keeps playing:** similar songs follow when the queue runs out
+## Why people use AURA
+
+- **Free music streaming:** play songs online without an account
+- **Hits for your country:** Bollywood, Punjabi, English, Latin and K-pop songs, picked by your region
+- **Search that finds songs:** type a song, artist or movie and get music, not news or interviews
+- **Daily mixes:** new songs every day, based on what you play and like
+- **Playlists:** make your own, sort them into folders, or paste a public playlist link to import it
+- **Equalizer:** 10 bands, 31 bands or parametric, with presets for bass, vocals and more
+- **Plays your files too:** FLAC, MP3, WAV, M4A and more, with lossless output
+- **Discord status:** show friends the song you are playing
+- **Updates itself:** new versions arrive on their own
 
 ## Screenshots
 
-| | |
+| Punjabi hits | Discover new songs |
 |---|---|
-| ![Punjabi hits](screenshots/hits.png) | ![Discover](screenshots/discover.png) |
-| ![Equalizer](screenshots/equalizer.png) | ![Full screen player](screenshots/full-screen.png) |
+| ![Punjabi songs playlist in AURA Music](screenshots/hits.png) | ![Daily music mixes in AURA Music](screenshots/discover.png) |
+| **Equalizer** | **Full screen player** |
+| ![Music equalizer for Windows with presets](screenshots/equalizer.png) | ![Full screen music player on Windows](screenshots/full-screen.png) |
 
-## Install
+## Download and install
 
 1. Open the [latest release](https://github.com/ashurana01/AURA-Music/releases/latest).
 2. Download the file ending in `setup.exe` and run it.
@@ -39,6 +48,16 @@ Windows may say "Windows protected your PC", because the installer has no Micros
 | `portable.zip` | Running without installing. Does not update itself. |
 
 You need 64-bit Windows 10 or 11, and an internet connection for streaming.
+
+## Questions
+
+**Is AURA Music free?** Yes. The app is free, and you do not need an account or a card.
+
+**Does it work on Windows 10 and Windows 11?** Yes, on 64-bit versions of both.
+
+**Can I play music offline?** Your own files play without internet. Streaming needs a connection.
+
+**Is there an Android or iPhone app?** Not yet. Both are planned.
 
 ## Updates
 
